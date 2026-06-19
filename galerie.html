@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eirênê Agency Hôtesses - Galerie</title>
+    <meta name="description" content="Galerie photos de nos hôtesses professionnelles : Mariages, Conférences, Accueil VIP, Promotions, Événements professionnels.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 60 60" width="60" height="60">
+                                <circle cx="30" cy="14" r="8" fill="#0F7B6C"/>
+                                <path d="M14 52 C14 52, 18 38, 30 38 C42 38, 46 52, 46 52" fill="#0F7B6C"/>
+                                <path d="M30 38 C30 38, 35 28, 42 26" stroke="#E8D48B" stroke-width="1.5" fill="none"/>
+                                <path d="M30 38 C30 38, 25 28, 18 26" stroke="#E8D48B" stroke-width="1.5" fill="none"/>
+                                <circle cx="30" cy="14" r="8" fill="none" stroke="#E8D48B" stroke-width="0.5"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">Eirênê Agency</span>
+                            <span class="logo-subtitle">Hôtesses</span>
+                        </div>
+                    </a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="galerie.html" class="active">Galerie</a></li>
+                        <li><a href="reservation.html">Réservation</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <span class="section-badge">Notre Galerie</span>
+            <h1>Moments <span style="color: var(--gold);">d'exception</span></h1>
+            <div class="divider centered">
+                <span class="divider-line"></span>
+                <span class="divider-icon"><i class="fas fa-star"></i></span>
+                <span class="divider-line"></span>
+            </div>
+            <p>Découvrez nos hôtesses en action lors de différents événements</p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all">Tous</button>
+                <button class="gallery-filter" data-filter="mariages">Mariages</button>
+                <button class="gallery-filter" data-filter="conferences">Conférences</button>
+                <button class="gallery-filter" data-filter="vip">Accueil VIP</button>
+                <button class="gallery-filter" data-filter="promotions">Promotions</button>
+                <button class="gallery-filter" data-filter="professionnel">Événements Pros</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Mariages -->
+                <div class="gallery-item gallery-item-large" data-category="mariages">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0F7B6C, #0a5c51);">
+                        <i class="fas fa-ring"></i>
+                        <span>Mariage Élégant</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Mariage Élégant</h4>
+                        <span>Accueil des invités avec élégance</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="mariages">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a7a6c, #0a5c51);">
+                        <i class="fas fa-heart"></i>
+                        <span>Cérémonie</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Cérémonie</h4>
+                        <span>Coordination parfaite</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="mariages">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2a8a7c, #0a5c51);">
+                        <i class="fas fa-glass-cheers"></i>
+                        <span>Réception</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Réception</h4>
+                        <span>Service attentionné</span>
+                    </div>
+                </div>
+
+                <!-- Conférences -->
+                <div class="gallery-item" data-category="conferences">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a1a3e, #16213e);">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <span>Conférence d'Entreprise</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Conférence</h4>
+                        <span>Accueil professionnel</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="conferences">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2a2a5e, #16213e);">
+                        <i class="fas fa-users"></i>
+                        <span>Forum Professionnel</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Forum</h4>
+                        <span>Gestion des inscriptions</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-large" data-category="conferences">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0a3d5c, #0a5c7a);">
+                        <i class="fas fa-presentation"></i>
+                        <span>Grande Conférence</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Grande Conférence</h4>
+                        <span>Orientation des participants</span>
+                    </div>
+                </div>
+
+                <!-- Accueil VIP -->
+                <div class="gallery-item" data-category="vip">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2d1b4e, #1a1a3e);">
+                        <i class="fas fa-star"></i>
+                        <span>Accueil VIP</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Accueil VIP</h4>
+                        <span>Service personnalisé</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="vip">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #3d2b5e, #2d1b4e);">
+                        <i class="fas fa-crown"></i>
+                        <span>Réception Prestige</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Réception Prestige</h4>
+                        <span>Élégance et raffinement</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="vip">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4d3b6e, #2d1b4e);">
+                        <i class="fas fa-handshake"></i>
+                        <span>Accueil Personnalisé</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Accueil</h4>
+                        <span>Professionnalisme</span>
+                    </div>
+                </div>
+
+                <!-- Promotions Commerciales -->
+                <div class="gallery-item gallery-item-large" data-category="promotions">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #3d2a1a, #5c3a0a);">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Promotion en Magasin</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Promotion</h4>
+                        <span>Animation commerciale</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="promotions">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4d3a2a, #5c3a0a);">
+                        <i class="fas fa-gift"></i>
+                        <span>Échantillonnage</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Échantillonnage</h4>
+                        <span>Distribution de produits</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="promotions">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #5d4a3a, #6c4a1a);">
+                        <i class="fas fa-tags"></i>
+                        <span>Promotion Produit</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Promotion</h4>
+                        <span>Démonstration produit</span>
+                    </div>
+                </div>
+
+                <!-- Événements Professionnels -->
+                <div class="gallery-item" data-category="professionnel">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a3d2a, #0a5c3a);">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Événement Professionnel</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Événement Pro</h4>
+                        <span>Service d'exception</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="professionnel">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2a4d3a, #1a6c4a);">
+                        <i class="fas fa-rocket"></i>
+                        <span>Lancement de Produit</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Lancement</h4>
+                        <span>Impact mémorable</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="professionnel">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0a3d5c, #0a5c7a);">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Séminaire d'Entreprise</span>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <h4>Séminaire</h4>
+                        <span>Organisation parfaite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Vous voulez voir plus ?</h2>
+                <p>Contactez-nous pour recevoir notre portfolio complet</p>
+                <a href="contact.html" class="btn btn-gold"><i class="fas fa-envelope"></i> Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 60 60" width="40" height="40">
+                                <circle cx="30" cy="14" r="8" fill="#E8D48B"/>
+                                <path d="M14 52 C14 52, 18 38, 30 38 C42 38, 46 52, 46 52" fill="#E8D48B"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">Eirênê Agency</span>
+                            <span class="logo-subtitle">Hôtesses</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Agence d'hôtesses professionnelles basée à Kolwezi pour tous vos événements en RDC.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/243834625126" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="reservation.html">Réservation</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Nos services</h4>
+                    <ul>
+                        <li><a href="services.html#mariages">Mariages</a></li>
+                        <li><a href="services.html#conferences">Conférences</a></li>
+                        <li><a href="services.html#seminaires">Séminaires</a></li>
+                        <li><a href="services.html#expositions">Expositions</a></li>
+                        <li><a href="services.html#lancements">Lancements</a></li>
+                        <li><a href="services.html">Événements pros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +243 834 625 126</li>
+                        <li><i class="fas fa-envelope"></i> raisagargano554@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Kolwezi, RDC</li>
+                        <li><i class="fas fa-clock"></i> Disponible 24h/24</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Eirênê Agency Hôtesses. Tous droits réservés.</p>
+                <p class="footer-slogan">"Votre image, notre priorité"</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
